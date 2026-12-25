@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balkan Vice Roleplay — Prop Attachment Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="editor" class="editor hidden" aria-hidden="true">
+  <aside id="panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+    <div class="tricolor" aria-hidden="true"></div>
+    <header class="head">
+      <div class="head-copy">
+        <span class="eyebrow" id="eyebrow">DEV TOOL · BALKAN VICE</span>
+        <h1 id="panelTitle">PROP ATTACH <span>EDITOR</span></h1>
+        <p id="subtitle">Loading...</p>
+      </div>
+      <button id="closeBtn" class="icon-btn" type="button" title="Close (Esc)" aria-label="Close editor">&times;</button>
+    </header>
+
+    <div class="toolbar">
+      <button id="testBtn" class="btn sm" type="button" title="Hide NUI panel and test the prop in game (return with /pattach)">HIDE UI / TEST</button>
+      <button id="undoBtn" class="btn sm ghost" type="button">↶ UNDO</button>
+      <button id="redoBtn" class="btn sm ghost" type="button">↷ REDO</button>
+      <span id="histInfo" class="hist-info"></span>
+    </div>
+
+    <nav id="tabs" class="tabs" aria-label="Editor sections">
+      <button type="button" class="tab active" data-tab="props">PROPS</button>
+      <button type="button" class="tab" data-tab="transform">TRANSFORM</button>
+      <button type="button" class="tab" data-tab="camera">CAMERA / ANIM</button>
+      <button type="button" class="tab" data-tab="export">EXPORT</button>
+    </nav>
+
+    <main id="tabBody" class="body"></main>
+
+    <footer class="foot">
+      <span id="footStatus">—</span>
+      <span class="keys"><kbd id="cmdKey">/pattach</kbd> · <kbd>Esc</kbd> <span id="closeLabel">close</span></span>
+    </footer>
+  </aside>
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
