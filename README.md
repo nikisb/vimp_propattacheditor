@@ -3,10 +3,12 @@
 A standalone visual VI:MP tool for attaching props to ped bones — no more guessing offsets, rotations and bone tags by hand. Built for **Balkan Vice Roleplay**, but it runs on any VI:MP server with no required dependencies (it is not tied to other Balkan Vice resources and can be shared as a standalone resource).
 
 Repository: https://github.com/nikisb/vimp_propattacheditor
-
+<img width="1920" height="1080" alt="R2dkU2YrOBs1" src="https://github.com/user-attachments/assets/87fe6b00-554b-4ad0-853c-a7aaa3c3f8b3" />
 **Language:** **English (`en`)** by default, with **Serbian (`sr`)** as an option. All UI strings, dropdowns, descriptions and Lua toasts/notifications follow the selected language.
 
 ## Features
+
+
 
 - **All props catalog:** **26,531 models** from `ragetools/vi-data` (`objects.json`, build `xboxsx-930`) in `data/props.tsv`, split into **204 groups**. Search by model name or group (e.g. `weed wacker`, `lawnmower`, `chair`, `garden`) with a group filter. Clicking a result fills the model field; then press **ADD**.
 - **Animation catalog:** **478,045 clips** in 18 categories (`anim_catalog.lua` + `data/anim_*.tsv`). Search by animation dictionary or clip name, play with `TaskPlayAnim`, and get an error instead of a T-pose if the dict or clip fails to load. Speed is recorded as metadata for export only (VI:MP does not use rate).
